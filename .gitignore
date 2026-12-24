@@ -1,0 +1,5 @@
+/kv
+/shardkv
+.DS_Store
+*.test
+coverage.out
